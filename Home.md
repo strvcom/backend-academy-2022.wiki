@@ -34,7 +34,7 @@ Throughout the eight weeks, we cover all aspects of backend development, from pr
 
 1. **[Node.js / npm / Ecosystem](https://github.com/strvcom/backend-academy-2022/wiki/Lesson-1:-Node.js-&-npm-&-Ecosystem)** - [Robert Rossmann](https://www.linkedin.com/in/robertrossmann/)
 1. **[JavaScript / TypeScript / Code Quality Tools](https://github.com/strvcom/backend-academy-2022/wiki/Lesson-2:-JavaScript-&-TypeScript-&-Code-Quality-Tools)** - [Jan Demel](https://www.linkedin.com/in/jan-demel-296816122/)
-1. **Project setup & Architecture in Nodejs App** - [Michal Klacko](https://www.linkedin.com/in/michalklacko/)
+1. **[Project setup & Architecture in Nodejs App](https://github.com/strvcom/backend-academy-2022/wiki/Lesson-3:-Project-setup-&-Architecture-in-Nodejs-App)** - [Michal Klacko](https://www.linkedin.com/in/michalklacko/)
 1. **API - REST / GraphQL** - [Pavel Polacek](https://www.linkedin.com/in/polacekpavel/)
 1. **A hands-on introduction to Terraform** - [Dyego Rodrigo](https://www.linkedin.com/in/dyego-rodrigo-957b4166/) *_pre-recorded_
 1. **DATA - PostgreSQL / Mongo / Firebase / Redis / ORMs** - [Honza Hybl](https://www.linkedin.com/in/janhybl/)
