@@ -39,3 +39,7 @@ For Jest there is a [ts-jest](https://github.com/kulshekhar/ts-jest) transformer
 Just follow the Getting started steps - install, do the `npx ts-jest config:init`, and then run Jest as usual
 
 More can be also found in the official [Jest docs](https://jestjs.io/docs/getting-started#via-ts-jest)
+
+## Homework
+
+Take your previous homework or any other BE project with API, choose one of testing frameworks and try to write both unit & integration tests. After that, try to generate a code coverage report and see which parts of your API you tested and which one you've missed. 😉
