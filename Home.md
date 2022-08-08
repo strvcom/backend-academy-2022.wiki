@@ -40,7 +40,7 @@ Throughout the eight weeks, we cover all aspects of backend development, from pr
 1. **[DATA – PostgreSQL / Mongo / Firebase / Redis / ORMs](https://github.com/strvcom/backend-academy-2022/wiki/Lesson-6:-DATA-%E2%80%93-PostgreSQL-&-Mongo-&-Firebase-&-Redis-&-ORMs)** - [Honza Hybl](https://www.linkedin.com/in/janhybl/)
 1. **[Testing – Mocha/Jest, Unit/Integration, Mocking](https://github.com/strvcom/backend-academy-2022/wiki/Lesson-7:-Testing-%E2%80%93-Mocha-&-Jest,-Unit-&-Integration,-Mocking)** - [Jan Jedlicka](https://www.linkedin.com/in/honzajedlicka/)
 1. **[Docker / K8's / IaC / Clouds / CI/CD](https://github.com/strvcom/backend-academy-2022/wiki/Lesson-8:-Docker-&-K8s-&-IaC-&-Clouds-&-CI&CD)** - [Jan Kraus](https://www.linkedin.com/in/jan-kraus-6808b6114/)
-1. **Performance Monitoring / Logging** - [Martin Pirkl](https://www.linkedin.com/in/martin-pirkl-249a2087/)
+1. **[Performance Monitoring / Logging](https://github.com/strvcom/backend-academy-2022/wiki/Lesson-9:-Performance-Monitoring-&-Logging)** - [Martin Pirkl](https://www.linkedin.com/in/martin-pirkl-249a2087/)
 
 ## Mentoring
 
